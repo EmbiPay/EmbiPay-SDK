@@ -1,0 +1,13 @@
+{
+  "name": "@embipay/sdk",
+  "version": "1.0.0",
+  "description": "JavaScript SDK for EmbiPay Admin and Agent APIs",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": ["embipay", "sdk", "api", "lending", "agents"],
+  "author": "",
+  "license": "ISC"
+}
