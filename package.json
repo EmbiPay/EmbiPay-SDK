@@ -4,10 +4,15 @@
   "description": "JavaScript SDK for EmbiPay Admin and Agent APIs",
   "main": "index.js",
   "type": "module",
-  "exports": {
-    ".": "./index.js"
+  "files": ["index.js"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EmbiPay/EmbiPay-SDK.git"
+  },
+  "homepage": "https://github.com/EmbiPay/EmbiPay-SDK#readme",
+  "bugs": {
+    "url": "https://github.com/EmbiPay/EmbiPay-SDK/issues"
   },
   "keywords": ["embipay", "sdk", "api", "lending", "agents"],
-  "author": "",
   "license": "ISC"
 }
